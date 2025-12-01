@@ -1,0 +1,145 @@
+body{
+  max-width: 1400px;
+}
+
+
+h1{
+ font-family: "Emilys Candy", serif,arial;
+ font-weight: 500;
+  font-style: normal;
+  font-size: 80px;
+  text-align: center;
+  
+}
+
+
+h2{
+
+font-family: "Emilys Candy", serif,arial;
+ font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+  text-align: center;
+  
+
+}
+
+
+
+html{
+  background-color: rgba(253, 242, 220);
+
+}
+
+
+
+.flex{
+  display: flex;
+  flex-direction:row ;
+  align-items: center;
+  height: 300px;
+  gap: 10%;   /* <-- FIXED space between the two images */
+  padding-left: 1%;
+  padding-right:1% ;
+  padding-bottom: 2%;
+  
+  padding-top:2% ;
+  margin-top: 3%;
+}
+
+
+
+
+.left{
+  flex: 1;                 /* make them equal width */
+  display: flex;
+  justify-content:flex-end;
+
+}
+
+.right{
+flex: 1;                 /* make them equal width */
+  display: flex;
+  justify-content:flex-start;
+
+}
+
+
+.drawing, .letter {
+  max-width: 300px; /* images stay same size */
+  width: 100%;
+  height: auto;
+}
+
+.first-line{
+  font-size: 80px;
+  
+}
+
+.second-line{
+font-size: 50px;
+font-weight: 400;
+margin: 0;
+}
+
+.flex-button{
+  display: flex;
+  flex-direction:row ;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 50px;
+  gap: 10%;   /* <-- FIXED space between the two images */
+  padding-left: 1%;
+  padding-right:1% ;
+  padding-bottom: 2%;
+  padding-top:2% ;
+  margin-top: 3%;
+}
+
+.left-button{
+  flex: 1;                 
+  display: flex;
+  justify-content:flex-end; 
+
+}
+
+.right-button{
+flex: 1;                 
+display: flex;
+justify-content:flex-start;
+
+}
+
+
+.button {
+background-color: rgb(162, 200, 219);
+color:white;
+border-radius: 50px;
+border-width: 1px;
+padding-top: 10px;
+padding-bottom: 10px;
+padding-left: 16px;
+padding-right: 16px;
+border: none;
+cursor: pointer;
+font-weight: bold;
+transition: box—shadow 0.15s;
+vertical-align: top;
+height: 80px;
+font-size: 30px;
+
+ max-width:300px; 
+  min-width: 100px;
+  width: 100%;
+  
+
+
+}
+
+.button:hover {
+box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.20)
+}
+
+.button:active {
+  opacity: 0.8;
+}

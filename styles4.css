@@ -1,0 +1,26 @@
+body {
+ max-width: 1400px;
+  background-image: url("cute.jpg");
+  background-repeat: repeat;     /* repeat horizontally + vertically */
+  background-size: auto;         /* keep the original image size */
+  background-position: top left; /* starting point */
+}
+.pic-box {
+  border: 10px solid rgba(236, 197, 97);      /* Border around the paragraph */
+  box-shadow: 0 4px 10px rgba(0,0,0,2);  /* Shadow */
+  padding: 15px;               /* Keeps paragraph inside the border */
+  max-width: 800px;            /* Optional: limit width */
+  margin: 20px auto;           /* Centers the box */
+  border-radius: 10px;          /* Optional: rounded corners */
+  overflow-wrap: break-word;   /* Break long words */
+  word-wrap: break-word;       /* Older support */
+  word-break: break-word; 
+  background-color:rgba(250, 249, 228) ;
+}
+
+.oreo{
+  margin: 0;                   /* Remove default margin */
+  max-width: 800px;
+  width: 100%;
+  height: auto;
+}
